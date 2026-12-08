@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0435-non-overlapping-intervals](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0907-sum-of-subarray-minimums](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0435-non-overlapping-intervals](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -260,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0621-task-scheduler) |
