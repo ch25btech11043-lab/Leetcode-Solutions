@@ -11,16 +11,18 @@
  */
 class Solution {
 public:
-    vector<int> pot(TreeNode* root,vector<int>& ans){
-        ans.push_back(root->val);
-        if(root->left) pot(root->left,ans);
-        if(root->right) pot(root->right,ans);
-        return ans;
-    }
     vector<int> preorderTraversal(TreeNode* root) {
-        if(root==NULL) return {};
         vector<int> ans;
-        pot(root,ans);
+        if(root==NULL) return ans;
+        stack<TreeNode*> st;
+        st.push(root);
+        while(!st.empty()){
+            TreeNode *node=st.top();
+            st.pop();
+            if(node->right) st.push(node->right);
+            if(node->left) st.push(node->left);
+            ans.push_back(node->val);
+        }
         return ans;
     }
 };
