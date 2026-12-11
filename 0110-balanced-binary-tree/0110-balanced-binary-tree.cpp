@@ -15,17 +15,16 @@ public:
         if(root == NULL) return 0;
 
         int l = maxdepth(root->left);
+        if(l==-1) return -1;
         int r = maxdepth(root->right);
+        if(r==-1) return -1;
+
+        if(abs(l-r)>1) return -1;
 
         return 1 + max(l, r);
     }
-
     bool isBalanced(TreeNode* root) {
         if(root == NULL) return true;
-
-        if(abs(maxdepth(root->left) - maxdepth(root->right)) > 1)
-            return false;
-
-        return isBalanced(root->left) && isBalanced(root->right);
+        return maxdepth(root)!=-1;   
     }
 };
