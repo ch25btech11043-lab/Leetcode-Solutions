@@ -11,16 +11,24 @@
  */
 class Solution {
 public:
-    vector<int> iot(TreeNode* root,vector<int>& ans){
-        if(root->left) iot(root->left,ans);
-        ans.push_back(root->val);
-        if(root->right) iot(root->right,ans);
-        return ans;
-    }
     vector<int> inorderTraversal(TreeNode* root) {
-        if(root==NULL) return {};
-        vector<int> ans;
-        iot(root,ans);
-        return ans;
+        vector<int> inorder;
+        if(root==NULL) return inorder;
+        stack<TreeNode*> st;
+        TreeNode* node=root;
+        while(true){
+            if(node!=NULL){
+                st.push(node);
+                node=node->left;
+            }
+            else{
+                if(st.empty()) break;
+                node=st.top();
+                st.pop();
+                inorder.push_back(node->val);
+                node=node->right;
+            }
+        }
+        return inorder;
     }
 };
