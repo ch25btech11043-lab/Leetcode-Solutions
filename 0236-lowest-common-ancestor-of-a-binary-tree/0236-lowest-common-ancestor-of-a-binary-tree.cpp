@@ -9,28 +9,12 @@
  */
 class Solution {
 public:
-    bool getpath(TreeNode* node,TreeNode* g,vector<TreeNode*>& arr){
-        if(!node) return false;
-        arr.push_back(node);
-        if(node==g) return true;
-        if(getpath(node->left,g,arr)||getpath(node->right,g,arr)) return true;
-        arr.pop_back();
-        return false;
-    }
-    vector<TreeNode*> findpath(TreeNode* root,TreeNode* g){
-        vector<TreeNode*> arr;
-        getpath(root,g,arr);
-        return arr;
-    }
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-        vector<TreeNode*> a=findpath(root,p);
-        vector<TreeNode*> b=findpath(root,q);
-        int f=min(a.size(),b.size());
-        TreeNode* ans=root;
-        for(int i=1;i<f;i++){
-            if(a[i]==b[i]) ans=a[i];
-            else break;
-        }
-        return ans;
+        if(root==NULL || root==p || root==q) return root;
+        TreeNode* left=lowestCommonAncestor(root->left,p,q);
+        TreeNode* right=lowestCommonAncestor(root->right,p,q);
+        if(left==NULL) return right;
+        else if(right==NULL) return left;
+        else return root;
     }
 };
