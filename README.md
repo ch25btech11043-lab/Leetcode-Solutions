@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Math
 |  |
 | ------- |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ch25btech11043-lab/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Recursion
 |  |
 | ------- |
